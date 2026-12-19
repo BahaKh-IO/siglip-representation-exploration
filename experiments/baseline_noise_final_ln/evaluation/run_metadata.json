@@ -1,0 +1,20 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "timm": "1.0.30",
+    "transformers": "5.20.2",
+    "cuda_available": false,
+    "gpus": [],
+    "cpu_threads": 4,
+    "git_commit": null
+  },
+  "argv": [
+    "/home/user/siglip-representation-exploration/src/evaluation/evaluate.py",
+    "--config",
+    "configs/eval_baseline.yaml"
+  ],
+  "env_OMP": null
+}

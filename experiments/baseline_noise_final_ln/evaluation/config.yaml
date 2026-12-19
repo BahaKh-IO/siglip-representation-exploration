@@ -1,0 +1,12 @@
+seed: 0
+out_dir: experiments/baseline_noise_final_ln/evaluation
+ckpt_dir: experiments/baseline_noise_final_ln
+teacher:
+  path: teachers/siglip-base-patch16-256
+data_root: data/imagenette2-320
+interpolation: bilinear
+n_eval: 1000
+n_ref: 1000
+noise_eval_seed: 900001
+noise_ref_seed: 900002
+batch_size: 32

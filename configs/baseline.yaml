@@ -1,0 +1,20 @@
+# Original baseline (handoff section 2). Values marked "assumed" were not recorded in the handoff.
+seed: 0                         # assumed
+out_dir: experiments/baseline_noise_final_ln
+teacher:
+  path: teachers/siglip-base-patch16-256
+  target: last_hidden_state     # post_layernorm token features, (B, 256, 768)
+student:
+  arch: vit_small_patch16_224   # img_size 256, patch 16, no CLS, global_pool "", head 384 -> 768
+input:
+  distribution: uniform         # U(-1, 1), fresh every step
+train:
+  global_batch_size: 64
+  lr: 1.0e-4
+  lr_schedule: constant         # assumed
+  weight_decay: 0.01
+  steps: 5000
+  ckpt_every: 500
+  log_every: 10
+  amp: false                    # assumed
+  grad_clip: null               # assumed

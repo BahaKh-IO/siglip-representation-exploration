@@ -1,0 +1,10 @@
+data/
+teachers/
+checkpoints/
+experiments/*/features/
+*.npy
+*.pt
+__pycache__/
+.venv/
+*.npz
+*.log

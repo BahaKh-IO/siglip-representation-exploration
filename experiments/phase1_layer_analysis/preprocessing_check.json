@@ -1,0 +1,12 @@
+{
+  "final_ln": {
+    "cos_bilinear_vs_bicubic": 0.9766367077827454,
+    "rel_dist_to_spread": 0.2471206784248352
+  },
+  "pooler": {
+    "cos_bilinear_vs_bicubic": 0.9901153445243835,
+    "rel_dist_to_spread": 0.23435619473457336
+  },
+  "pixel_max_abs_diff": 0.28235292434692383,
+  "n_images": 100
+}
